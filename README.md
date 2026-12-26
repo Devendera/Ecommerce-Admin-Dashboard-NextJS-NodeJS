@@ -152,36 +152,103 @@ npm run dev
 
 <h2>Project screenshots</h2>
 
+<h3>Featured products</h3>
+<p align="center">
+  <a href="./assets/featured-products.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/featured-products.png" alt="Featured products section of the Singitronic store" width="900">
+  </a>
+</p>
+
 <h3>Home page</h3>
 
 <h3>Shop page</h3>
+<p align="center">
+  <a href="./assets/shop-page.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/shop-page.png" alt="Singitronic shop page" width="900">
+  </a>
+</p>
 
 <h3>Single product page</h3>
+<p align="center">
+  <a href="./assets/single-product-page.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/single-product-page.png" alt="Singitronic single product page" width="900">
+  </a>
+</p>
 
 <h3>Register page</h3>
+<p align="center">
+  <a href="./assets/register-page.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/register-page.png" alt="Singitronic register page" width="900">
+  </a>
+</p>
 
 <h3>Login page</h3>
+<p align="center">
+  <a href="./assets/login-page.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/login-page.png" alt="Singitronic login page" width="900">
+  </a>
+</p>
 
 <h3>Search page</h3>
+<p align="center">
+  <a href="./assets/search-page.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/search-page.png" alt="Singitronic search page" width="900">
+  </a>
+</p>
 
 
 <h3>Wishlist page</h3>
+<p align="center">
+  <a href="./assets/wishlist-page.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/wishlist-page.png" alt="Singitronic wishlist page" width="900">
+  </a>
+</p>
 
 
 <h3>Cart page</h3>
+<p align="center">
+  <a href="./assets/cart-page.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/cart-page.png" alt="Singitronic cart page" width="900">
+  </a>
+</p>
 
 
 <h3>Checkout page</h3>
+<p align="center">
+  <a href="./assets/checkout-page.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/checkout-page.png" alt="Singitronic checkout page" width="900">
+  </a>
+</p>
 
 
 <h3>Admin dashboard - All orders page</h3>
+<p align="center">
+  <a href="./assets/singitronic-admin-orders-page.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/singitronic-admin-orders-page.png" alt="Singitronic admin dashboard - all orders" width="900">
+  </a>
+</p>
 
 
 <h3>Admin dashboard - All products page</h3>
+<p align="center">
+  <a href="./assets/singitronic-admin-products-page.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/singitronic-admin-products-page.png" alt="Singitronic admin dashboard - all products" width="900">
+  </a>
+</p>
 
 
-<h3>Admin dashboard - All categories page<h3>
+<h3>Admin dashboard - All categories page</h3>
+<p align="center">
+  <a href="./assets/singitronic-admin-categories-page.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/singitronic-admin-categories-page.png" alt="Singitronic admin dashboard - all categories" width="900">
+  </a>
+</p>
 
 
 <h3>Admin dashboard - All users page</h3>
+<p align="center">
+  <a href="./assets/singitronic-admin-users-page.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/singitronic-admin-users-page.png" alt="Singitronic admin dashboard - all users" width="900">
+  </a>
+</p>
 
